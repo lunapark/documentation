@@ -75,4 +75,4 @@ alt="Mode Preview : la console affiche Hello! après un clic sur le bouton"
 
 - **Afficher la position de la souris** : connectez la sortie **Mouse Event** du nœud d'événement à un nœud `Get Property` avec le chemin `clientX`, et affichez sa valeur. Voir [Événements](../interface/events) pour tous les événements et leurs sorties.
 - **Compter les clics** : ajoutez une variable `count` à la page, puis enchaînez `Set count` (avec `count + 1`) avant **Log**. C'est l'exemple du [Graphe](../visual-scripting/graph#exemple-de-logique-dans-le-graphe). Pour partager le compteur entre les pages, utilisez un [store](../logic/store).
-- **Afficher la valeur** : ajoutez un élément **Variable** lié à `count` pour la voir se mettre à jour sur la page.
+- **Afficher la valeur** : ajoutez un élément **Text** et liez son [**Content**](../interface/text#afficher-une-seule-valeur) à `count` pour la voir se mettre à jour sur la page.

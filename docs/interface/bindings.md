@@ -17,11 +17,11 @@ Most fields of the Builder inspector can take a fixed value or follow a variable
 
 Bindings are available in:
 
-- the **Properties** panel (element and component properties, and the `{name}` placeholders of **Custom text** and **Custom HTML**);
+- the **Properties** panel (element and component properties, and the `{name}` placeholders of **Text** and **HTML** elements);
 - the **Rendering** panel (**Condition** and **Loop**);
 - the **Classes** of the **Element** panel;
 - the **Style** panel and the quick style panels;
-- event parameters, slot scopes, and the **Variable** element.
+- event parameters, slot scopes, and the [**Content**](./text#show-a-single-value) of **Text** elements.
 
 ## Value types
 

@@ -23,7 +23,7 @@ In the editor, the database is a **PGlite** instance (PostgreSQL compiled to Web
 
 Each **Database** file is a table. Create one in the **Explorer** with **New > Database**, then open it to define its columns (name and type) in the **Columns** section of the Inspector, and [edit its rows](#editing-rows) in the main view.
 
-The `id`, `created_at`, and `updated_at` columns are added automatically to every table and can't be edited. `id` is a UUID, and `updated_at` is refreshed on every update.
+The `id`, `createdAt`, and `updatedAt` columns are added automatically to every table and can't be edited. `id` is a UUID, and `updatedAt` is refreshed on every update.
 
 In the editor, the rows are saved in the Database file, with the project. Rows written by logic you run in the editor (a route test, a cron run) are saved too.
 

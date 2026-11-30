@@ -37,7 +37,7 @@ The toolbar has extra buttons in Builder mode:
 |---|---|
 | **Show insert mode** | Shows insertion points on the canvas. See [Builder](./builder#with-insert-mode). |
 | <LIcon :icon="faBan" /> **Block interactions** | On by default: clicks select elements, events don't run, links don't navigate, and inputs don't change variables. Turn it off to try the page without leaving Builder mode. Clicks still select elements. |
-| <LIcon :icon="faText" /> **Preview text** | Shows **Custom text** and **Variable** elements with their final content and values, instead of editable text and variable names. |
+| <LIcon :icon="faText" /> **Preview text** | Shows **Text** elements with their final content and values, instead of editable text and variable names. |
 
 ## Common buttons
 

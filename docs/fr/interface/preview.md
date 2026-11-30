@@ -37,7 +37,7 @@ La barre d'outils a des boutons en plus en mode Builder :
 |---|---|
 | **Show insert mode** | Affiche les points d'insertion sur le canevas. Voir [Builder](./builder#avec-le-mode-insertion). |
 | <LIcon :icon="faBan" /> **Block interactions** | Activé par défaut : les clics sélectionnent les éléments, les événements ne s'exécutent pas, les liens ne naviguent pas et les champs ne modifient pas les variables. Désactivez-le pour essayer la page sans quitter le mode Builder. Les clics sélectionnent toujours les éléments. |
-| <LIcon :icon="faText" /> **Preview text** | Affiche les éléments **Custom text** et **Variable** avec leur contenu et leurs valeurs finales, au lieu du texte modifiable et des noms de variables. |
+| <LIcon :icon="faText" /> **Preview text** | Affiche les éléments **Text** avec leur contenu et leurs valeurs finales, au lieu du texte modifiable et des noms de variables. |
 
 ## Boutons communs
 

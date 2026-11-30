@@ -103,11 +103,11 @@ Example: Display a list of items
 ### 3. Display the Elements in the Interface
 
 1. Inside the Template, add a **Block**.
-2. Insert a **Variable** component into this div.
-3. Link this variable to `Template[].Value`, which corresponds to each element of the iterated array.
+2. Insert a **Text** element into this block.
+3. In the inspector, click **+** next to **Content** and pick `Template[].Value`, which corresponds to each element of the iterated array.
 4. Now, when you view the **Articles** page in the interface, you will see each element of the `articles` array displayed in a new block.
 
 <DImage
 :src="Screen6" :width="1280" :height="720"
-alt="Variable element bound to Template[].value, listing each article in the preview"
+alt="Preview of the Articles page, with each article in its own block"
 />

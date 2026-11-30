@@ -101,7 +101,7 @@ Cet exemple part d'une table `articles` (voir [Base de données](./database#prep
 
 ### 2. Appeler la route depuis l'interface
 
-1. Dans la page, créez une variable `articles` de type `Array` d'`Object` avec un champ `title` (string). Cela permettra de n'afficher que les titres dans l'interface, sans `id`, `created_at` ni `updated_at`.
+1. Dans la page, créez une variable `articles` de type `Array` d'`Object` avec un champ `title` (string). Cela permettra de n'afficher que les titres dans l'interface, sans `id`, `createdAt` ni `updatedAt`.
 
    <DImage :src="ArticlesVariable" :width="1280" :height="720" alt="Panneau des variables avec la variable articles définie comme Array d'Object avec le champ title" />
 

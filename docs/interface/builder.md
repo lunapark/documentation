@@ -37,7 +37,7 @@ The icon at the start of each line is the element type. Click it to change the t
 
 ## Inserting elements
 
-There are three ways to add an element.
+There are four ways to add an element.
 
 ### From the layout tree
 
@@ -57,14 +57,18 @@ The same menu can **Wrap in component** (wrap the selection in a new **Block**),
 alt="Context menu of a layout element with Create before, Create after, Create inside, Wrap in component, and Copy Style"
 />
 
-### With insert mode
+### From the canvas
 
-Toggle **Show insert mode** in the toolbar under the main view. Insertion points appear around and inside the elements of the canvas. Click one to open the element list and insert the element right there.
+Select an element and click **+** in its label on the canvas to open the element list. The new element is added after the selected one, or inside it if it is the root element or an empty container.
 
 <DImage
 :src="InsertVideo" :width="1280" :height="720"
-alt="Insert mode: blue insertion points on the canvas and the element list opened after a button"
+alt="Clicking + in the label of a button on the canvas, then picking a Nuxt UI button to add it after the first one"
 />
+
+### With insert mode
+
+Toggle **Show insert mode** in the toolbar under the main view. Insertion points appear around and inside the elements of the canvas. Click one to open the element list and insert the element right there.
 
 ## The element list
 
@@ -74,16 +78,15 @@ alt="Insert mode: blue insertion points on the canvas and the element list opene
 | **Package** | A component provided by an installed [npm package](../integrations/npm). |
 | **Slot** | Where the children given to this component are displayed. See [Components](./components). |
 | **Template** | Show content under a condition, or repeat it for each item of a list. See [Conditions and Loops](./templates). |
-| **Custom text** | Text written directly on the canvas, with formatting and variables. Pick its **Tag**: `span`, `p`, `h1`, `h2`, `h3`... See [Text](./text). |
-| **Custom HTML** | Raw HTML code. See [Text](./text#custom-html). |
-| **Variable** | Display the value of a variable. |
+| **Text** | Text written directly on the canvas, with formatting and variables, or the value of a variable. Pick its **Tag**: `span`, `p`, `h1`, `h2`, `h3`... See [Text](./text). |
+| **HTML** | Raw HTML code. See [Text](./text#html). |
 | **Link** | A link to a page of your app or to a URL. |
 | **Input** | A text field (`input` or `textarea`), with a type, a placeholder, and a value. |
 | **Media** | An image, a video, or an audio file. |
 | **Component** | One of the components of your project. Shown once the project has at least one component. |
 
 ::: tip Buttons
-For a styled button, use a plugin component such as **Nuxt UI** > **Element** > **Button**, and set its **label** in the **Properties** panel. For a native button, use a **Block** with the `button` tag, with a **Custom text** inside it for the label.
+For a styled button, use a plugin component such as **Nuxt UI** > **Element** > **Button**, and set its **label** in the **Properties** panel. For a native button, use a **Block** with the `button` tag, with a **Text** element inside it for the label.
 :::
 
 ## Plugin components

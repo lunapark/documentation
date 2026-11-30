@@ -7,7 +7,7 @@ import TypeToPageVideo from '/assets/images/layout/components/type-to-page.webm'
 import Model from '/assets/images/layout/components/model.png';
 import ModelBinding from '/assets/images/layout/components/model-binding.png';
 import {faSquare} from "@fortawesome/pro-regular-svg-icons";
-import { faBolt, faBox, faGear, faPuzzlePiece, faQuoteLeft, faCode } from "@fortawesome/pro-solid-svg-icons";
+import { faBox, faGear, faPuzzlePiece, faQuoteLeft, faCode } from "@fortawesome/pro-solid-svg-icons";
 
 import Screen1 from '/assets/images/layout/components/editor.png';
 </script>
@@ -42,9 +42,8 @@ Voici quelques options à votre disposition pour chaque élément de mise en pag
 - <LIcon :icon="faBox" /> **Composant** - Utilisez l'un des composants personnalisés que vous avez créés.
 - <LIcon :icon="faPuzzlePiece" /> **Slot** - Indique où les enfants de ce composant doivent aller.
 - <LIcon :icon="faGear" /> **Modèle** - Cela vous permet de faire des rendus conditionnels ou en boucle.
-- <LIcon :icon="faQuoteLeft" /> **Texte personnalisé** - Écrivez du texte mis en forme, avec des variables (voir [Texte](./text)).
-- <LIcon :icon="faCode" /> **HTML personnalisé** - Écrivez du code HTML personnalisé.
-- <LIcon :icon="faBolt" /> **Variable** - Utilisez ce type d'élément pour afficher une variable.
+- <LIcon :icon="faQuoteLeft" /> **Text** - Écrivez du texte mis en forme, avec des variables, ou affichez la valeur d'une variable (voir [Texte](./text)).
+- <LIcon :icon="faCode" /> **HTML** - Écrivez du code HTML brut.
 
 ## Model
 

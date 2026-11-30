@@ -101,7 +101,7 @@ This example starts from an `articles` table (see [Database](./database#preparin
 
 ### 2. Call the route from the interface
 
-1. In the page, create an `articles` variable typed as `Array` of `Object` with a `title` field (string). This way only the titles show up in the interface, without `id`, `created_at`, or `updated_at`.
+1. In the page, create an `articles` variable typed as `Array` of `Object` with a `title` field (string). This way only the titles show up in the interface, without `id`, `createdAt`, or `updatedAt`.
 
    <DImage :src="ArticlesVariable" :width="1280" :height="720" alt="Variables panel with the articles variable defined as Array of Object with the title field" />
 

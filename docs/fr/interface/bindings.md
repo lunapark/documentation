@@ -17,11 +17,11 @@ La plupart des champs de l'inspector du Builder acceptent une valeur fixe ou sui
 
 Les liaisons sont disponibles dans :
 
-- le panneau **Properties** (propriétés des éléments et des composants, et les emplacements `{nom}` des **Custom text** et **Custom HTML**) ;
+- le panneau **Properties** (propriétés des éléments et des composants, et les emplacements `{nom}` des éléments **Text** et **HTML**) ;
 - le panneau **Rendering** (**Condition** et **Loop**) ;
 - les **Classes** du panneau **Element** ;
 - le panneau **Style** et les panneaux de style rapide ;
-- les paramètres d'événements, les scopes de slots et l'élément **Variable**.
+- les paramètres d'événements, les scopes de slots et le [**Content**](./text#afficher-une-seule-valeur) des éléments **Text**.
 
 ## Types de valeur
 

@@ -1,5 +1,5 @@
 ---
-description: "Write formatted text in Luna Park: the Custom text markup, variables in text, Custom HTML, and Text files."
+description: "Write formatted text in Luna Park: the markup of Text elements, variables in text, HTML elements, and Text files."
 ---
 
 <script setup lang="ts">
@@ -11,15 +11,15 @@ import TextFileImage from '/assets/images/interface/text/text-file.png';
 
 # Text
 
-The **Custom text** element holds text written directly on the canvas, with formatting and variables. Add one from the element list of the [layout tree](./builder#the-element-list), and pick its HTML **Tag** in the **Element** panel: `span` (default), `p`, `div`, `h1`, `h2`, or `h3`.
+The **Text** element holds text written directly on the canvas, with formatting and variables. Add one from the element list of the [layout tree](./builder#the-element-list), and pick its HTML **Tag** in the **Element** panel: `span` (default), `p`, `div`, `h1`, `h2`, or `h3`.
 
 ## Writing on the canvas
 
-In [Builder mode](./preview#builder-mode), click a Custom text on the canvas to edit it in place. The formatting markers stay visible while you edit, so you always see what you typed.
+In [Builder mode](./preview#builder-mode), click a Text element on the canvas to edit it in place. The formatting markers stay visible while you edit, so you always see what you typed.
 
 <DImage
   :src="TypingVideo" :width="1280" :height="720"
-  alt="Typing at the end of a Custom text on the canvas: the bold marker is formatted as it is typed"
+  alt="Typing at the end of a Text element on the canvas: the bold marker is formatted as it is typed"
 />
 
 To see the text as visitors will, turn on **Preview text** in the toolbar under the main view, or switch to **Preview** mode.
@@ -42,9 +42,10 @@ Wrap words with a marker to format them:
 | `=highlight=` | <mark>highlight</mark> |
 | `` `code` `` | `code` |
 | `[Luna Park](https://luna-park.app)` | a link, opened in a new tab |
+| `[Pricing](/pricing)` | a link to a page of your app, opened in the same tab |
 | `https://luna-park.app` | an automatic link |
 
-This is not standard Markdown: `**bold**`, `_italic_`, or `# Title` are not formatting in a Custom text. To make a heading, pick an `h1`, `h2`, or `h3` **Tag** instead.
+This is not standard Markdown: `**bold**`, `_italic_`, or `# Title` are not formatting in a Text element. To make a heading, pick an `h1`, `h2`, or `h3` **Tag** instead.
 
 ## Variables in text
 
@@ -56,7 +57,7 @@ Only {stock} left, from {price} €
 
 <DImage
   :src="EditingImage" :width="1280" :height="720"
-  alt="Custom text with the stock and price placeholders, bound to the stock and price variables in the Properties panel"
+  alt="Text element with the stock and price placeholders, bound to the stock and price variables in the Properties panel"
 />
 
 - Names contain letters, digits, `_`, and `$`.
@@ -66,17 +67,25 @@ Only {stock} left, from {price} €
 
 In Builder mode, placeholders are shown with their name. **Preview text** shows their values.
 
-## Custom HTML
+### Show a single value
 
-The **Custom HTML** element renders raw HTML, for markup the other elements don't cover (an embed, an SVG, a table). Edit it in the code editor of the element.
+To display only a value, without any text around it, click **+** next to **Content** in the **Element** panel and pick a variable. You can add [operations](./bindings#operations) to it.
 
-Insert values with double braces, like `{{price}}`. As for Custom text, each placeholder becomes a property to bind in the **Properties** panel. Unlike Custom text, values are inserted as HTML: never put values typed by visitors in a Custom HTML element.
+- The value replaces the text written on the canvas, even when it is empty. Remove the binding to get your text back.
+- The value is shown as plain text, without formatting.
+- Until you pick a variable, the element keeps showing its text.
+
+## HTML
+
+The **HTML** element renders raw HTML, for markup the other elements don't cover (an embed, an SVG, a table). Edit it in the code editor of the element.
+
+Insert values with double braces, like `{{price}}`. As in a Text element, each placeholder becomes a property to bind in the **Properties** panel. Unlike in a Text element, values are inserted as HTML: never put values typed by visitors in an HTML element.
 
 ## Text files
 
 A **Text** file (**New > Text** in the Explorer) is a document made of blocks, for content longer than a few lines: a guide, terms of service, release notes. `Enter` starts a new block, and `Backspace` at the start of a block merges it with the previous one.
 
-Text files use the same inline formatting as Custom text, plus a marker at the start of a block to change its kind:
+Text files use the same inline formatting as Text elements, plus a marker at the start of a block to change its kind:
 
 | Block starts with | Result |
 |---|---|

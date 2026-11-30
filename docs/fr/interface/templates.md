@@ -103,11 +103,11 @@ Exemple : Afficher une liste d'articles
 ### 3. Afficher les Éléments dans l'Interface
 
 1. À l'intérieur du `Template`, ajoutez un `Block`.
-2. Insérez un composant `Variable` dans ce `Block`.
-3. Liez cette variable à `Template[].Value`, qui correspond à chaque élément du tableau itéré.
+2. Insérez un élément **Text** dans ce `Block`.
+3. Dans l'inspecteur, cliquez sur **+** à côté de **Content** et choisissez `Template[].Value`, qui correspond à chaque élément du tableau itéré.
 4. Maintenant, lorsque vous visualisez la page **Articles** dans l'interface, vous verrez chaque élément du tableau `articles` affiché dans un nouveau bloc.
 
 <DImage
 :src="Screen6" :width="1280" :height="720"
-alt="Élément Variable lié à Template[].value, affichant chaque article dans l'aperçu"
+alt="Aperçu de la page Articles, avec chaque article dans son propre bloc"
 />

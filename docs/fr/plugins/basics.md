@@ -161,21 +161,26 @@ makePlugin({
 
 Chaque entrée peut être une string ou une fonction qui renvoie une string. Pour injecter du code dans l'application compilée, utilisez [`build.injections`](./backend#injections-de-code).
 
-## Onglets de réglages
+## Espace de travail du plugin
 
-Pour les réglages qu'un formulaire ne peut pas exprimer, ajoutez vos propres composants Vue comme onglets des réglages (**Settings**) du plugin :
+Cliquer sur le bouton d'un plugin dans l'en-tête de l'éditeur ouvre un panneau flottant avec le formulaire `config`, un bouton pour supprimer le plugin et, si le plugin a des sections, un bouton pour ouvrir son espace de travail. L'espace de travail affiche le formulaire `config`, vos propres sections, et une section Plugin pour le supprimer. Passez `workspace.openOnClick` à `true` pour ouvrir l'espace de travail directement depuis le bouton de l'en-tête.
+
+Pour les réglages qu'un formulaire ne peut pas exprimer, ajoutez vos propres composants Vue comme sections de cet espace de travail :
 
 ```ts
-import { shallowRef } from 'vue';
 import { faGear } from '@fortawesome/pro-solid-svg-icons';
 import MySettings from './MySettings.vue';
 
 makePlugin({
-    settings: [
-        { label: 'General', icon: faGear, component: shallowRef(MySettings) }
-    ]
+    workspace: {
+        sections: [
+            { id: 'general', component: MySettings, icon: faGear, title: 'General', description: 'Sous-titre facultatif.' }
+        ]
+    }
 });
 ```
+
+`LCard` et `LSettingRow` de `@luna-park/design` donnent à vos sections le même style que les espaces de travail de l'éditeur.
 
 ## Fenêtres personnalisées
 

@@ -57,12 +57,14 @@ A variable can also be **computed**: its value is recalculated automatically (se
 
 ### 2. Add a Display Element
 
-1. Insert a **Variable** element into your component's tree.
-2. Select this element and link it to a variable in the inspection panel.
+1. Insert a **Text** element into your component's tree and type `{score}` in it.
+2. In the **Properties** panel, link `score` to the variable.
+
+To display only the value, you can link the [**Content**](../interface/text#show-a-single-value) of the element instead.
 
 <DImage
   :src="Screen2" :width="1280" :height="720"
-  alt="Variable element bound to the score variable in the inspector"
+  alt="Text element with a score placeholder, bound to the score variable in the Properties panel"
 />
 
 ### 3. Add Buttons to Modify the Variable

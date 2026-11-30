@@ -23,7 +23,7 @@ Dans l'éditeur, la base est une instance **PGlite** (PostgreSQL compilé en Web
 
 Chaque fichier **Database** est une table. Créez-en une dans l'**Explorer** avec **New > Database**, puis ouvrez-la pour définir ses colonnes (nom et type) dans la section **Columns** de l'Inspector, et [modifier ses lignes](#modifier-les-lignes) dans la vue principale.
 
-Les colonnes `id`, `created_at` et `updated_at` sont ajoutées automatiquement à chaque table et ne sont pas modifiables. `id` est un UUID, et `updated_at` est mis à jour à chaque modification.
+Les colonnes `id`, `createdAt` et `updatedAt` sont ajoutées automatiquement à chaque table et ne sont pas modifiables. `id` est un UUID, et `updatedAt` est mis à jour à chaque modification.
 
 Dans l'éditeur, les lignes sont enregistrées dans le fichier Database, avec le projet. Les lignes écrites par la logique exécutée dans l'éditeur (un test de route, une exécution de cron) sont enregistrées aussi.
 

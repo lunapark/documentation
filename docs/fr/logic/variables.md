@@ -57,12 +57,14 @@ alt="Inspecteur avec une variable score de type Number et une valeur par défaut
 
 ### 2. Ajouter un élément d'affichage
 
-1. Insérez un élément **Variable** dans l'arborescence de votre composant.
-2. Sélectionnez cet élément et liez-le à une variable dans le panneau d'inspection.
+1. Insérez un élément **Text** dans l'arborescence de votre composant et tapez-y `{score}`.
+2. Dans le panneau **Properties**, liez `score` à la variable.
+
+Pour afficher uniquement la valeur, vous pouvez plutôt lier le [**Content**](../interface/text#afficher-une-seule-valeur) de l'élément.
 
 <DImage
 :src="Screen2" :width="1280" :height="720"
-alt="Élément Variable lié à la variable score dans l'inspecteur"
+alt="Élément Text avec un emplacement score, lié à la variable score dans le panneau Properties"
 />
 
 ### 3. Ajouter des boutons pour modifier la variable

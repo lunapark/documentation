@@ -7,7 +7,7 @@ import TypeToPageVideo from '/assets/images/layout/components/type-to-page.webm'
 import Model from '/assets/images/layout/components/model.png';
 import ModelBinding from '/assets/images/layout/components/model-binding.png';
 import {faSquare} from "@fortawesome/pro-regular-svg-icons";
-import { faBolt, faBox, faGear, faPuzzlePiece, faQuoteLeft, faCode } from "@fortawesome/pro-solid-svg-icons";
+import { faBox, faGear, faPuzzlePiece, faQuoteLeft, faCode } from "@fortawesome/pro-solid-svg-icons";
 
 import Screen1 from '/assets/images/layout/components/editor.png';
 </script>
@@ -42,9 +42,8 @@ Here are a few options at your disposal for each layout element, here are the mo
 - <LIcon :icon="faBox" /> **Component** - Use one of the custom components you created.
 - <LIcon :icon="faPuzzlePiece" /> **Slot** - Indicate where the children of this component should go.
 - <LIcon :icon="faGear" /> **Template** - This allows you to do conditional or loop rendering.
-- <LIcon :icon="faQuoteLeft" /> **Custom text** - Write formatted text, with variables (see [Text](./text)).
-- <LIcon :icon="faCode" /> **Custom HTML** - Write custom HTML code.
-- <LIcon :icon="faBolt" /> **Variable** - Use this kind of element to display a variable.
+- <LIcon :icon="faQuoteLeft" /> **Text** - Write formatted text, with variables, or display the value of a variable (see [Text](./text)).
+- <LIcon :icon="faCode" /> **HTML** - Write raw HTML code.
 
 ## Model
 

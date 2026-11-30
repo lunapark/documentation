@@ -161,21 +161,26 @@ makePlugin({
 
 Each entry can be a string or a function that returns a string. To inject code into the compiled app, use [`build.injections`](./backend#code-injections).
 
-## Settings tabs
+## Plugin workspace
 
-For settings that a form can't express, add your own Vue components as tabs of the plugin's **Settings**:
+Clicking a plugin's button in the editor header opens a floating panel with the `config` form, a button to remove the plugin and, when the plugin has sections, a button to open its workspace. The workspace shows the `config` form, your own sections, and a Plugin section to remove it. Set `workspace.openOnClick` to `true` to open the workspace directly from the header button.
+
+For settings that a form can't express, add your own Vue components as sections of that workspace:
 
 ```ts
-import { shallowRef } from 'vue';
 import { faGear } from '@fortawesome/pro-solid-svg-icons';
 import MySettings from './MySettings.vue';
 
 makePlugin({
-    settings: [
-        { label: 'General', icon: faGear, component: shallowRef(MySettings) }
-    ]
+    workspace: {
+        sections: [
+            { id: 'general', component: MySettings, icon: faGear, title: 'General', description: 'Optional subtitle.' }
+        ]
+    }
 });
 ```
+
+`LCard` and `LSettingRow` from `@luna-park/design` give your sections the same look as the editor's own workspaces.
 
 ## Custom windows
 

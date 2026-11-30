@@ -15,7 +15,7 @@ Un projet Luna Park est une arborescence de fichiers affichée dans l'**Explorer
 | Component | Un morceau d'interface réutilisable, avec sa propre logique. | [Composants](../interface/components) |
 | Page | Un composant accessible via une URL. | [Composants](../interface/components) |
 | Store | Un état global partagé par tous les composants. | [Store](../logic/store) |
-| Text | Du texte riche écrit dans le markdown de Luna Park, affiché avec l'élément **Custom text**. | |
+| Text | Du texte riche écrit dans le markdown de Luna Park, affiché avec l'élément **Text**. | |
 | Route | Un endpoint HTTP du backend. | [Routes](../backend-data/routes) |
 | Database | Une table et ses lignes. | [Base de données](../backend-data/database) |
 | Cron | Une tâche backend exécutée selon un planning. | [Cron](../backend-data/cron) |

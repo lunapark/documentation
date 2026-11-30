@@ -37,7 +37,7 @@ L'icône au début de chaque ligne indique le type de l'élément. Cliquez dessu
 
 ## Insérer des éléments
 
-Il y a trois façons d'ajouter un élément.
+Il y a quatre façons d'ajouter un élément.
 
 ### Depuis l'arborescence
 
@@ -57,14 +57,18 @@ Le même menu permet d'envelopper la sélection dans un nouveau **Block** (**Wra
 alt="Menu contextuel d'un élément avec Create before, Create after, Create inside, Wrap in component et Copy Style"
 />
 
-### Avec le mode insertion
+### Depuis le canevas
 
-Activez **Show insert mode** dans la barre d'outils sous la vue principale. Des points d'insertion apparaissent autour et à l'intérieur des éléments du canevas. Cliquez sur l'un d'eux pour ouvrir la liste des éléments et insérer l'élément à cet endroit.
+Sélectionnez un élément et cliquez sur **+** dans son étiquette sur le canevas pour ouvrir la liste des éléments. Le nouvel élément est ajouté après l'élément sélectionné, ou à l'intérieur s'il s'agit de l'élément racine ou d'un conteneur vide.
 
 <DImage
 :src="InsertVideo" :width="1280" :height="720"
-alt="Mode insertion : des points d'insertion bleus dans le canevas et la liste des éléments ouverte après un bouton"
+alt="Clic sur + dans l'étiquette d'un bouton du canevas, puis choix d'un bouton Nuxt UI pour l'ajouter après le premier"
 />
+
+### Avec le mode insertion
+
+Activez **Show insert mode** dans la barre d'outils sous la vue principale. Des points d'insertion apparaissent autour et à l'intérieur des éléments du canevas. Cliquez sur l'un d'eux pour ouvrir la liste des éléments et insérer l'élément à cet endroit.
 
 ## La liste des éléments
 
@@ -74,16 +78,15 @@ alt="Mode insertion : des points d'insertion bleus dans le canevas et la liste d
 | **Package** | Un composant fourni par un [package npm](../integrations/npm) installé. |
 | **Slot** | L'endroit où s'affichent les enfants donnés à ce composant. Voir [Composants](./components). |
 | **Template** | Afficher un contenu sous condition, ou le répéter pour chaque élément d'une liste. Voir [Conditions et boucles](./templates). |
-| **Custom text** | Du texte écrit directement dans le canevas, avec mise en forme et variables. Choisissez sa balise : `span`, `p`, `h1`, `h2`, `h3`... Voir [Texte](./text). |
-| **Custom HTML** | Du code HTML brut. Voir [Texte](./text#custom-html). |
-| **Variable** | Afficher la valeur d'une variable. |
+| **Text** | Du texte écrit directement dans le canevas, avec mise en forme et variables, ou la valeur d'une variable. Choisissez sa balise : `span`, `p`, `h1`, `h2`, `h3`... Voir [Texte](./text). |
+| **HTML** | Du code HTML brut. Voir [Texte](./text#html). |
 | **Link** | Un lien vers une page de votre application ou vers une URL. |
 | **Input** | Un champ de texte (`input` ou `textarea`), avec un type, un placeholder et une valeur. |
 | **Media** | Une image, une vidéo ou un fichier audio. |
 | **Component** | L'un des composants de votre projet. Affiché dès que le projet a au moins un composant. |
 
 ::: tip Boutons
-Pour un bouton stylisé, utilisez un composant de plugin comme **Nuxt UI** > **Element** > **Button**, et réglez son **label** dans le panneau **Properties**. Pour un bouton natif, utilisez un **Block** avec la balise `button`, et un **Custom text** à l'intérieur pour son libellé.
+Pour un bouton stylisé, utilisez un composant de plugin comme **Nuxt UI** > **Element** > **Button**, et réglez son **label** dans le panneau **Properties**. Pour un bouton natif, utilisez un **Block** avec la balise `button`, et un élément **Text** à l'intérieur pour son libellé.
 :::
 
 ## Composants de plugins
