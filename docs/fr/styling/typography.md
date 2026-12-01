@@ -19,6 +19,7 @@ Chaque élément de texte peut être rendu avec une balise HTML différente selo
 - `p` : paragraphe standard.
 - `div` : bloc générique.
 - `h1`, `h2`, `h3` : titres.
+- `caption`, `th`, `td` : légende, cellule d'en-tête et cellule d'un [tableau](../interface/builder#tableaux).
 
 <DImage
 :src="Screen1" :width="1280" :height="720"
@@ -58,6 +59,7 @@ Ces propriétés contrôlent la disposition et les effets appliqués au texte.
 | **Overflow** | Gère le débordement du texte (clip, ellipsis, etc.). |
 | **Shadow** | Ajoute une ombre portée au texte. |
 | **Transform** | Transforme le texte (uppercase, capitalize, lowercase). |
+| **Vertical Align** | Aligne verticalement le contenu d'une cellule de tableau, ou un élément en ligne par rapport au texte qui l'entoure. Proposé uniquement pour les balises auxquelles il s'applique habituellement. |
 | **Wrap** | Définit si le texte se casse automatiquement ou reste sur une seule ligne. |
 
 ## Bonnes pratiques

@@ -24,6 +24,8 @@ Chaque élément de votre projet peut être stylisé individuellement dans l'ins
 
 Pour ajouter une catégorie de style (par exemple, couleur, typographie, taille), cliquez simplement sur le bouton **+** dans l'onglet style. Vous pouvez activer ou désactiver chaque propriété en cliquant sur son nom.
 
+Certaines propriétés ne sont proposées que pour les balises HTML auxquelles elles s'appliquent. Par exemple, la catégorie **Table** (**Collapse**, **Layout** et **Spacing**) est proposée pour un `table`. Une propriété déjà définie reste visible si vous changez la balise. Pour utiliser une propriété sur une autre balise, trouvez-la avec le bouton de recherche de l'onglet style. Les [classes](./classes) proposent toutes les propriétés, car elles peuvent être utilisées sur n'importe quel élément.
+
 <DImage
 :src="Screen2" :width="1280" :height="720"
 alt="Section Style de l'inspecteur pour un élément texte sélectionné"

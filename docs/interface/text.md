@@ -11,7 +11,7 @@ import TextFileImage from '/assets/images/interface/text/text-file.png';
 
 # Text
 
-The **Text** element holds text written directly on the canvas, with formatting and variables. Add one from the element list of the [layout tree](./builder#the-element-list), and pick its HTML **Tag** in the **Element** panel: `span` (default), `p`, `div`, `h1`, `h2`, or `h3`.
+The **Text** element holds text written directly on the canvas, with formatting and variables. Add one from the element list of the [layout tree](./builder#the-element-list), and pick its HTML **Tag** in the **Element** panel: `span` (default), `p`, `div`, `h1`, `h2`, `h3`... In a [table](./builder#tables), a Text can also be a `th` or `td` cell, or the `caption`.
 
 ## Writing on the canvas
 

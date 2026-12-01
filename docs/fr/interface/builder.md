@@ -33,7 +33,9 @@ L'arborescence reflète le canevas : chaque ligne est un élément, et les ligne
 - Faites glisser une ligne par sa poignée pour la déplacer avant, après ou dans un autre élément. Dans le canevas, maintenez `Ctrl` pour déplacer rapidement les éléments.
 - `Ctrl + X` / `Ctrl + C` / `Ctrl + V` coupent, copient et collent les éléments, `Suppr` les supprime.
 
-L'icône au début de chaque ligne indique le type de l'élément. Cliquez dessus pour changer le type d'un élément existant.
+Un **Block** est affiché avec sa balise HTML : **Div**, **Section**, **Table**... Si vous lui donnez un nom, la balise est entre parenthèses : **Leads (Table)**.
+
+L'icône au début de chaque ligne indique le type de l'élément ou sa balise. Cliquez dessus pour changer le type d'un élément existant. Ouvrez **Block** dans ce menu pour choisir directement une balise, par exemple **Block** > **List** > **ul**.
 
 ## Insérer des éléments
 
@@ -74,11 +76,12 @@ Activez **Show insert mode** dans la barre d'outils sous la vue principale. Des 
 
 | Élément | Description |
 |---|---|
-| **Block** | Un conteneur qui peut avoir des enfants. Choisissez sa balise HTML (**Tag**) dans le panneau Element : `div`, `section`, `header`, `nav`, `form`, `button`, `hr`... |
+| **Block** | Un conteneur qui peut avoir des enfants. Choisissez sa balise HTML (**Tag**) dans le panneau Element : `div`, `section`, `header`, `nav`, `form`, `ul`, `table`, `button`, `hr`... Les balises proches sont regroupées : **Section**, **Form**, **List**, **Table**... |
+| **Table** | Un tableau prêt à l'emploi, composé d'éléments Block et Text. Voir [Tableaux](#tableaux). |
 | **Package** | Un composant fourni par un [package npm](../integrations/npm) installé. |
 | **Slot** | L'endroit où s'affichent les enfants donnés à ce composant. Voir [Composants](./components). |
 | **Template** | Afficher un contenu sous condition, ou le répéter pour chaque élément d'une liste. Voir [Conditions et boucles](./templates). |
-| **Text** | Du texte écrit directement dans le canevas, avec mise en forme et variables, ou la valeur d'une variable. Choisissez sa balise : `span`, `p`, `h1`, `h2`, `h3`... Voir [Texte](./text). |
+| **Text** | Du texte écrit directement dans le canevas, avec mise en forme et variables, ou la valeur d'une variable. Choisissez sa balise : `span`, `p`, `h1`, `h2`, `h3`, `th`, `td`... Voir [Texte](./text). |
 | **HTML** | Du code HTML brut. Voir [Texte](./text#html). |
 | **Link** | Un lien vers une page de votre application ou vers une URL. |
 | **Input** | Un champ de texte (`input` ou `textarea`), avec un type, un placeholder et une valeur. |
@@ -88,6 +91,27 @@ Activez **Show insert mode** dans la barre d'outils sous la vue principale. Des 
 ::: tip Boutons
 Pour un bouton stylisé, utilisez un composant de plugin comme **Nuxt UI** > **Element** > **Button**, et réglez son **label** dans le panneau **Properties**. Pour un bouton natif, utilisez un **Block** avec la balise `button`, et un élément **Text** à l'intérieur pour son libellé.
 :::
+
+## Tableaux
+
+Choisissez **Table** dans la liste des éléments pour ajouter un tableau avec une ligne d'en-tête et deux lignes de contenu de trois cellules. Il est composé d'éléments classiques : des éléments **Block** pour `table`, `thead`, `tbody` et `tr`, et des éléments **Text** pour les cellules `th` et `td`. Modifiez le texte des cellules dans le canevas, et ajoutez, déplacez ou supprimez des lignes et des cellules comme n'importe quel élément.
+
+Un nouvel élément prend la balise attendue par son parent :
+
+| Parent | Nouvel élément |
+|---|---|
+| `table` | `tbody` |
+| `thead`, `tbody`, `tfoot` | `tr` |
+| `tr` dans un `thead` | `th` |
+| Autre `tr` | `td` |
+| `colgroup` | `col` |
+| `ul`, `ol` | `li` |
+
+Une cellule peut être un **Text**, ou un **Block** si elle contient d'autres éléments, comme un bouton. Déplacer un élément existant ne change pas sa balise.
+
+- **Fusionner des cellules** : sélectionnez une cellule et ajoutez **Colspan** ou **Rowspan** dans le panneau **Properties**. Une cellule `th` a aussi **Scope**, qui indique aux lecteurs d'écran à quelles cellules l'en-tête s'applique.
+- **Afficher une liste** : sélectionnez un `tr` du `tbody` et ajoutez une **Loop** dans le panneau **Rendering**, pour répéter la ligne pour chaque élément de la liste. Puis [liez](./bindings) le texte de ses cellules à l'élément courant.
+- **Styliser le tableau** : sélectionnez le `table` et ajoutez la catégorie **Table** dans le panneau **Style**. Voir [Style](../styling/overview#stylisation-des-elements).
 
 ## Composants de plugins
 

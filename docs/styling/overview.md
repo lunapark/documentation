@@ -24,6 +24,8 @@ Each element of your project can be styled individually in the inspector, under 
 
 To add a style category (e.g., color, typography, size), simply click the **+** button in the style tab. You can enable or disable each property by clicking on its name.
 
+Some properties are only offered for the HTML tags they apply to. For example, the **Table** category (**Collapse**, **Layout**, and **Spacing**) is offered for a `table`. A property that is already set stays visible if you change the tag. To use a property on another tag, find it with the search button of the style tab. [Classes](./classes) offer every property, since they can be used on any element.
+
 <DImage
 :src="Screen2" :width="1280" :height="720"
 alt="Style section of the inspector for a selected text element"

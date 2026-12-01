@@ -27,7 +27,7 @@ La page s'ouvre en mode **Builder** : le canevas au milieu, l'**arborescence de 
 
 ## 2. Ajouter un bouton
 
-1. Dans l'arborescence, cliquez sur le bouton **liste** sous le **Block** racine, puis choisissez **Nuxt UI** > **Element** > **Button**. Le bouton est ajouté et sélectionné.
+1. Dans l'arborescence, cliquez sur le bouton **liste** sous la **Div** racine, puis choisissez **Nuxt UI** > **Element** > **Button**. Le bouton est ajouté et sélectionné.
 2. Dans le panneau **Element** de l'inspecteur, réglez **Name** sur `Hello button`.
 3. Dans le panneau **Properties**, réglez **label** sur `Say hello`.
 

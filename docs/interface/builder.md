@@ -33,7 +33,9 @@ The layout tree mirrors the canvas: each line is an element, and indented lines 
 - Drag a line by its grip to move it before, after, or inside another element. On the canvas, hold `Ctrl` to drag elements quickly.
 - `Ctrl + X` / `Ctrl + C` / `Ctrl + V` cut, copy, and paste elements, `Del` deletes them.
 
-The icon at the start of each line is the element type. Click it to change the type of an existing element.
+A **Block** is shown with its HTML tag: **Div**, **Section**, **Table**... If you give it a name, the tag is in parentheses: **Leads (Table)**.
+
+The icon at the start of each line shows the element type or its tag. Click it to change the type of an existing element. Open **Block** in this menu to pick a tag directly, for example **Block** > **List** > **ul**.
 
 ## Inserting elements
 
@@ -74,11 +76,12 @@ Toggle **Show insert mode** in the toolbar under the main view. Insertion points
 
 | Element | Description |
 |---|---|
-| **Block** | A container that can have children. Pick its HTML **Tag** in the Element panel: `div`, `section`, `header`, `nav`, `form`, `button`, `hr`... |
+| **Block** | A container that can have children. Pick its HTML **Tag** in the Element panel: `div`, `section`, `header`, `nav`, `form`, `ul`, `table`, `button`, `hr`... Related tags are grouped: **Section**, **Form**, **List**, **Table**... |
+| **Table** | A ready-made table, built from Block and Text elements. See [Tables](#tables). |
 | **Package** | A component provided by an installed [npm package](../integrations/npm). |
 | **Slot** | Where the children given to this component are displayed. See [Components](./components). |
 | **Template** | Show content under a condition, or repeat it for each item of a list. See [Conditions and Loops](./templates). |
-| **Text** | Text written directly on the canvas, with formatting and variables, or the value of a variable. Pick its **Tag**: `span`, `p`, `h1`, `h2`, `h3`... See [Text](./text). |
+| **Text** | Text written directly on the canvas, with formatting and variables, or the value of a variable. Pick its **Tag**: `span`, `p`, `h1`, `h2`, `h3`, `th`, `td`... See [Text](./text). |
 | **HTML** | Raw HTML code. See [Text](./text#html). |
 | **Link** | A link to a page of your app or to a URL. |
 | **Input** | A text field (`input` or `textarea`), with a type, a placeholder, and a value. |
@@ -88,6 +91,27 @@ Toggle **Show insert mode** in the toolbar under the main view. Insertion points
 ::: tip Buttons
 For a styled button, use a plugin component such as **Nuxt UI** > **Element** > **Button**, and set its **label** in the **Properties** panel. For a native button, use a **Block** with the `button` tag, with a **Text** element inside it for the label.
 :::
+
+## Tables
+
+Pick **Table** in the element list to add a table with a header row and two body rows of three cells. It is made of regular elements: **Block** elements for `table`, `thead`, `tbody`, and `tr`, and **Text** elements for the `th` and `td` cells. Edit the text of the cells on the canvas, and add, move, or delete rows and cells like any other element.
+
+A new element gets the tag its parent expects:
+
+| Parent | New element |
+|---|---|
+| `table` | `tbody` |
+| `thead`, `tbody`, `tfoot` | `tr` |
+| `tr` in a `thead` | `th` |
+| Other `tr` | `td` |
+| `colgroup` | `col` |
+| `ul`, `ol` | `li` |
+
+A cell can be a **Text**, or a **Block** if it contains other elements, such as a button. Moving an existing element does not change its tag.
+
+- **Merge cells**: select a cell and add **Colspan** or **Rowspan** in the **Properties** panel. A `th` cell also has **Scope**, which tells screen readers which cells the header applies to.
+- **Display a list**: select a `tr` in the `tbody` and add a **Loop** in the **Rendering** panel, to repeat the row for each item. Then [bind](./bindings) the text of its cells to the current item.
+- **Style the table**: select the `table` and add the **Table** category in the **Style** panel. See [Styling](../styling/overview#element-styling).
 
 ## Plugin components
 

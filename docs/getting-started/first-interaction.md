@@ -27,7 +27,7 @@ The page opens in **Builder** mode: the canvas in the middle, the **layout tree*
 
 ## 2. Add a button
 
-1. In the layout tree, click the **list** button under the root **Block**, then pick **Nuxt UI** > **Element** > **Button**. The button is added and selected.
+1. In the layout tree, click the **list** button under the root **Div**, then pick **Nuxt UI** > **Element** > **Button**. The button is added and selected.
 2. In the **Element** panel of the inspector, set **Name** to `Hello button`.
 3. In the **Properties** panel, set **label** to `Say hello`.
 

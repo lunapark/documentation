@@ -19,6 +19,7 @@ Each text element can be rendered with a different HTML tag depending on its rol
 - `p`: standard paragraph.
 - `div`: generic block.
 - `h1`, `h2`, `h3`: headings.
+- `caption`, `th`, `td`: caption, header cell, and cell of a [table](../interface/builder#tables).
 
 <DImage
   :src="screen1" :width="1280" :height="720"
@@ -58,6 +59,7 @@ These properties control the layout and effects applied to the text.
 | **Overflow** | Manages text overflow (clip, ellipsis, etc.). |
 | **Shadow** | Adds a drop shadow to the text. |
 | **Transform** | Transforms the text (uppercase, capitalize, lowercase). |
+| **Vertical Align** | Aligns the content of a table cell, or an inline element with the text around it. Only offered for the tags it usually applies to. |
 | **Wrap** | Defines if the text breaks automatically or stays on a single line. |
 
 ## Best Practices

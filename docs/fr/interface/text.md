@@ -11,7 +11,7 @@ import TextFileImage from '/assets/images/interface/text/text-file.png';
 
 # Texte
 
-L'élément **Text** contient du texte écrit directement sur le canevas, avec mise en forme et variables. Ajoutez-en un depuis la liste des éléments de l'[arborescence](./builder#la-liste-des-elements), et choisissez sa **Tag** HTML dans le panneau **Element** : `span` (par défaut), `p`, `div`, `h1`, `h2` ou `h3`.
+L'élément **Text** contient du texte écrit directement sur le canevas, avec mise en forme et variables. Ajoutez-en un depuis la liste des éléments de l'[arborescence](./builder#la-liste-des-elements), et choisissez sa **Tag** HTML dans le panneau **Element** : `span` (par défaut), `p`, `div`, `h1`, `h2`, `h3`... Dans un [tableau](./builder#tableaux), un Text peut aussi être une cellule `th` ou `td`, ou la légende (`caption`).
 
 ## Écrire sur le canevas
 
