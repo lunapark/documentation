@@ -7,7 +7,7 @@ description: "Install and use the Luna Park desktop editor to work on local proj
 Luna Park Desktop is the same editor as the cloud version, packaged as a native application. Projects live in a folder on your computer, so you can keep [versions](../workspace/versions) of them, open them in your IDE, and let local AI agents work on them.
 
 ::: warning Beta
-The desktop app is in beta. Enable [version history](../workspace/versions) or keep a backup of important projects.
+The desktop app is in beta. Projects get [version history](../workspace/versions) automatically, but keep a backup of important projects.
 :::
 
 ## What the desktop app adds

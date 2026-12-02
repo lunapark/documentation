@@ -3,7 +3,6 @@ description: "Gardez des versions d'un projet Luna Park sur l'application de bur
 ---
 
 <script setup lang="ts">
-import Enable from "/assets/images/workspace/versions/enable.png";
 import Save from "/assets/images/workspace/versions/save.png";
 import History from "/assets/images/workspace/versions/history.png";
 import HeaderMenu from "/assets/images/workspace/versions/header-menu.png";
@@ -27,18 +26,13 @@ L'historique des versions garde des versions nommées de votre projet : vous voy
 L'historique des versions est disponible dans l'[application de bureau](../getting-started/desktop-app). C'est un vrai dépôt git dans le dossier du projet, géré par Luna Park : vous n'avez pas besoin d'installer git, et rien ne quitte votre ordinateur tant que vous ne connectez pas de [dépôt distant](#depot-distant).
 :::
 
-## Activer l'historique des versions
+## Le dépôt
 
-Ouvrez l'espace **Versions** depuis la barre d'outils du panneau **Workspace**, ou cliquez sur le bouton **Versions** de la barre supérieure. Cliquez sur **Enable** pour créer le dépôt.
-
-<DImage
-:src="Enable" :width="1280" :height="720"
-alt="Espace Versions d'un projet sans historique, avec le bouton Enable"
-/>
+Chaque projet desktop a un historique des versions : Luna Park crée le dépôt dans le dossier du projet à sa première ouverture. Ouvrez l'espace **Versions** depuis la barre d'outils du panneau **Workspace**, ou cliquez sur le bouton **Versions** de la barre supérieure.
 
 L'historique commence sur une branche nommée `main`. Les fichiers qui ne concernent que votre ordinateur sont exclus : les secrets du fichier `.env`, le dossier de build, les conversations Sidekick, les cookies définis dans l'éditeur, et l'état de votre éditeur (onglets ouverts, tri de l'explorateur).
 
-Si le dossier du projet se trouve dans un autre dépôt git, l'historique des versions n'est pas encore disponible pour lui.
+Si le dossier du projet se trouve dans un autre dépôt git, Luna Park n'y touche pas et l'historique des versions n'est pas encore disponible pour lui. Si le dépôt n'a pas pu être créé, l'espace **Versions** affiche un bouton **Enable** pour réessayer.
 
 ## Enregistrer une version
 
@@ -218,4 +212,4 @@ Le jeton est gardé dans le gestionnaire d'identifiants de votre ordinateur, jam
 
 ## Sans historique des versions
 
-Les projets sans historique des versions ont quand même des copies automatiques : Luna Park garde des copies du projet dans un dossier `.history` à l'ouverture et avant une exécution de Sidekick ou une suppression en masse.
+Les projets situés dans un autre dépôt git ont des copies dans un dossier `.history` à la place des [points de sauvegarde](#points-de-sauvegarde), aux mêmes moments. Les projets enregistrés avec une ancienne version de l'application peuvent aussi avoir un dossier `.history`. Restaurez ces copies depuis l'entrée **History** du menu du projet sur l'écran d'accueil.

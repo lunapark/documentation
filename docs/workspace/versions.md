@@ -3,7 +3,6 @@ description: "Keep versions of a Luna Park desktop project: save and restore ver
 ---
 
 <script setup lang="ts">
-import Enable from "/assets/images/workspace/versions/enable.png";
 import Save from "/assets/images/workspace/versions/save.png";
 import History from "/assets/images/workspace/versions/history.png";
 import HeaderMenu from "/assets/images/workspace/versions/header-menu.png";
@@ -27,18 +26,13 @@ Version history keeps named versions of your project, so you can see what change
 Version history is available in the [desktop app](../getting-started/desktop-app). It is a real git repository in the project folder, managed by Luna Park: you don't need to install git, and nothing leaves your computer unless you connect a [remote](#remote).
 :::
 
-## Enable version history
+## The repository
 
-Open the **Versions** workspace from the toolbar of the **Workspace** panel, or click the **Versions** button of the top bar. Click **Enable** to create the repository.
-
-<DImage
-:src="Enable" :width="1280" :height="720"
-alt="Versions workspace of a project without history, with the Enable button"
-/>
+Every desktop project gets version history: Luna Park creates the repository in the project folder the first time the project opens. Open the **Versions** workspace from the toolbar of the **Workspace** panel, or click the **Versions** button of the top bar.
 
 The history starts on a branch named `main`. Files that only matter on your computer are left out: the secrets in `.env`, the build folder, Sidekick conversations, the cookies set in the editor, and your editor state (open tabs, explorer sorting).
 
-If the project folder is inside another git repository, version history is not available for it yet.
+If the project folder is inside another git repository, Luna Park leaves it alone and version history is not available for it yet. If the repository could not be created, the **Versions** workspace shows an **Enable** button to try again.
 
 ## Save a version
 
@@ -218,4 +212,4 @@ The token is kept in the credential store of your computer, never in the project
 
 ## Without version history
 
-Projects without version history still get automatic snapshots: Luna Park keeps copies of the project in a `.history` folder when it opens and before a Sidekick run or a mass deletion.
+Projects inside another git repository get copies in a `.history` folder instead of [checkpoints](#checkpoints), at the same moments. Projects saved with an older version of the app may also have a `.history` folder. Restore these copies from the **History** item of the project menu on the home screen.

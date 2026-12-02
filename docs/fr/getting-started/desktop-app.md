@@ -7,7 +7,7 @@ description: "Installez et utilisez l'éditeur desktop de Luna Park pour travail
 Luna Park Desktop est le même éditeur que la version cloud, sous forme d'application native. Les projets sont des dossiers sur votre ordinateur : vous pouvez en garder des [versions](../workspace/versions), les ouvrir dans votre IDE et laisser des agents IA locaux travailler dessus.
 
 ::: warning Bêta
-L'application desktop est en bêta. Activez l'[historique des versions](../workspace/versions) ou gardez une sauvegarde de vos projets importants.
+L'application desktop est en bêta. Les projets ont automatiquement un [historique des versions](../workspace/versions), mais gardez une sauvegarde de vos projets importants.
 :::
 
 ## Ce qu'apporte l'application desktop
