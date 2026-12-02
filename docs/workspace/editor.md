@@ -11,7 +11,7 @@ import Screen5 from '/assets/images/layout/editor/console.png';
 import Screen6 from '/assets/images/layout/editor/main-view.png';
 import ImmersiveVideo from '/assets/images/layout/editor/immersive.webm';
 import Workspace from '/assets/images/layout/editor/workspace.png';
-import {faDiagramProject, faSwatchbook, faShelves, faCog, faTowerCell} from "@fortawesome/pro-solid-svg-icons";
+import {faDiagramProject, faSwatchbook, faShelves, faCog, faTowerCell, faClockRotateLeft} from "@fortawesome/pro-solid-svg-icons";
 </script>
 
 # Editor
@@ -39,6 +39,7 @@ alt="Workspace buttons above the explorer, with the Tokens workspace open in the
 | <LIcon :icon="faShelves" /> **Libraries** | Built-in [node libraries](../visual-scripting/libraries), [plugins](../integrations/plugins), and [npm packages](../integrations/npm). |
 | <LIcon :icon="faCog" /> **Settings** | **General** (app name, history mode), **SEO** (see [SEO](../deployment/seo)), **Progressive Web App** (see [Web App](../deployment/web)), **Backend** (cookie salt), the **Cookies** set in the editor, and the **Stores** (reset them, or clear their [persisted values](../logic/store#reset-stores)). |
 | <LIcon :icon="faTowerCell" /> **Injection** | Code injected in the app: **Head**, **Body**, **Script**, and **Style** (see [Advanced Style](../styling/advanced-style)). |
+| <LIcon :icon="faClockRotateLeft" /> **Versions** | Desktop app only: save and restore versions, branches, workspaces, and the remote repository (see [Versions](./versions)). |
 
 Each workspace is split into sections: the toolbar at its top jumps to a section.
 
@@ -82,7 +83,10 @@ alt="Inspector displaying the properties of a layout element"
 
 The console is located at the bottom of the editor. It lets you log values to debug your application. To display a value in it, use the `Log` node in the logic editor. The value is also sent to your browser's console.
 
-The bottom panel has a second tab, **Templates**, listing ready-made components provided by your plugins. Drag one into the **Explorer** to add it to your project as a new file.
+The bottom panel has other tabs:
+
+- **Components** lists the components you can add to a page: your own, in the folders of your project, and those of your plugins, one folder per plugin. Each card shows a live preview. Drag a card onto the canvas or into the layout tree to insert it. See [Builder](../interface/builder).
+- **Templates**, when your plugins provide some, lists ready-made components. Drag one into the **Explorer** to add it to your project as a new file.
 
 Point your cursor at the panel's border and drag it to resize it, or use the toggle button to hide it.
 
@@ -101,7 +105,7 @@ The main view is the central part of the editor. It displays the working file. F
 | **Preview** | Use the component as in the final app. |
 | **Logic** | Edit the component's visual scripting graph. |
 
-Other options let you **Open preview in new window**, **Block interactions**, **Lock preview mode**, and show or hide the [insert mode](../interface/builder#with-insert-mode).
+The toolbar at the bottom left of the main view switches between these modes (`Alt + 1`, `Alt + 2`, `Alt + 3`), and has buttons for the [insert mode](../interface/builder#with-insert-mode), **Interact with the preview**, **Preview text**, **Lock mode across pages**, **Preview code**, and **Open preview in new window**. For components, it also sets the **Frame** and the **Background** of the canvas, and **Show versions** shows several versions of the component side by side. See [Preview](../interface/preview).
 
 <DImage
 :src="Screen6" :width="1280" :height="720"

@@ -25,7 +25,7 @@ import Screen1 from '/assets/images/layout/components/editor.png';
 
 When selecting a component file, you'll get a few configuration options in the inspector panel. Here are the most common ones:
 
-- **Component** - This allows you to toggle between the page and component mode, as well as changing the preview mode (see [Preview](./preview)), and to add a [model](#model).
+- **Component** - This allows you to toggle between the page and component mode, and to add a [model](#model). The preview settings (frame, background, versions) are in the toolbar of the main view (see [Preview](./preview#component-preview)).
 - **Properties** - Here, you can add custom properties which will be available as variable inside your component.
 - **Variables** - Those will be the variables you want to use, but not exposed as properties.
 - **Computed** - The computed variables are variables whose value is automatically recalculated based on other variables or conditions.

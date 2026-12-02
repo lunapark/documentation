@@ -139,6 +139,8 @@ Pendant que Sidekick travaille, cliquez sur **Stop Sidekick** pour l'interrompre
 
 À la fin d'une exécution, un résumé liste les fichiers modifiés. Cliquez sur **Review** pour les voir, ouvrir un fichier, ou cliquez sur **Undo run** pour annuler toutes les modifications de cette exécution. Si vous avez modifié certains de ces fichiers entre-temps, Sidekick s'arrête et propose d'annuler uniquement les fichiers inchangés (**Undo unchanged files**).
 
+**Review graphs** ouvre une [vérification visuelle](./versions#verifier-les-modifications) de l'exécution sur le canevas : nœuds et éléments ajoutés, modifiés et supprimés, ancienne et nouvelle version côte à côte, et annulation par graphe ou par fichier.
+
 ## Ce que Sidekick peut faire
 
 Dans tous les modes, Sidekick peut lire l'arborescence, chercher dans les fichiers, lister les nœuds, composants, tokens et plugins, et chercher dans la documentation de Luna Park.

@@ -4,10 +4,10 @@ description: "Installez et utilisez l'éditeur desktop de Luna Park pour travail
 
 # Application Desktop
 
-Luna Park Desktop est le même éditeur que la version cloud, sous forme d'application native. Les projets sont des dossiers sur votre ordinateur : vous pouvez les versionner avec Git, les ouvrir dans votre IDE et laisser des agents IA locaux travailler dessus.
+Luna Park Desktop est le même éditeur que la version cloud, sous forme d'application native. Les projets sont des dossiers sur votre ordinateur : vous pouvez en garder des [versions](../workspace/versions), les ouvrir dans votre IDE et laisser des agents IA locaux travailler dessus.
 
 ::: warning Bêta
-L'application desktop est en bêta. Gardez une sauvegarde ou un historique Git de vos projets importants.
+L'application desktop est en bêta. Activez l'[historique des versions](../workspace/versions) ou gardez une sauvegarde de vos projets importants.
 :::
 
 ## Ce qu'apporte l'application desktop
@@ -17,6 +17,7 @@ L'application desktop est en bêta. Gardez une sauvegarde ou un historique Git d
 | Projets locaux | Les projets sont de simples dossiers sur le disque (voir [Fichiers du projet](../workspace/project-files#format-sur-disque)). |
 | Serveurs locaux | Générez le projet et lancez-le en local, avec rechargement à chaud (voir [Compilation](../deployment/compilation#compiler-dans-l-application-desktop)). |
 | Applications natives | Créez des applications desktop, Android et iOS (voir [Applications desktop](../deployment/desktop) et [Applications mobiles](../deployment/mobile)). |
+| Historique des versions | Enregistrez des versions, vérifiez les modifications sur le canevas, utilisez des branches et des espaces de travail, et publiez sur GitHub ou GitLab (voir [Versions](../workspace/versions)). |
 | IA locale | Utilisez des modèles ou des agents de code locaux dans le [Sidekick](../workspace/sidekick#connecter-une-ia). |
 | Serveur MCP | Laissez un agent externe comme Claude Code travailler sur le projet (voir [Agents IA](../integrations/ai-agents)). |
 

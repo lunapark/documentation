@@ -25,7 +25,7 @@ alt="Éditeur avec le composant Layout ouvert : explorateur, arbre des élément
 
 Lorsque vous sélectionnez un fichier de composant, vous obtenez quelques options de configuration dans le panneau d'inspection. Voici les plus courantes :
 
-- **Composant** - Cela vous permet de basculer entre le mode page et composant, ainsi que de changer le mode d'aperçu (voir [Aperçu](./preview)), et d'ajouter un [model](#model).
+- **Composant** - Cela vous permet de basculer entre le mode page et composant, et d'ajouter un [model](#model). Les réglages d'aperçu (cadre, fond, versions) sont dans la barre d'outils de la vue principale (voir [Aperçu](./preview#apercu-des-composants)).
 - **Propriétés** - Ici, vous pouvez ajouter des propriétés personnalisées qui seront disponibles en tant que variables dans votre composant.
 - **Variables** - Ce sont les variables que vous souhaitez utiliser, mais qui ne sont pas exposées en tant que propriétés.
 - **Calculées** - Les variables calculées sont des variables dont la valeur est automatiquement recalculée en fonction d'autres variables ou conditions.

@@ -139,6 +139,8 @@ While Sidekick works, click **Stop Sidekick** to interrupt it. Messages sent in 
 
 At the end of a run, a summary lists the changed files. Click **Review** to see them, open a file, or click **Undo run** to revert all the changes of that run. If you edited some of these files since, Sidekick stops and offers to **Undo unchanged files** only.
 
+**Review graphs** opens a [visual review](./versions#review-changes) of the run on the canvas: added, changed and removed nodes and elements, the old and new versions side by side, and undo per graph or per file.
+
 ## What Sidekick can do
 
 In every mode, Sidekick can read the file tree, search files, list nodes, components, tokens, and plugins, and search the Luna Park documentation.

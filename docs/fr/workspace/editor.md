@@ -11,7 +11,7 @@ import Screen5 from '/assets/images/layout/editor/console.png';
 import Screen6 from '/assets/images/layout/editor/main-view.png';
 import ImmersiveVideo from '/assets/images/layout/editor/immersive.webm';
 import Workspace from '/assets/images/layout/editor/workspace.png';
-import {faDiagramProject, faSwatchbook, faShelves, faCog, faTowerCell} from "@fortawesome/pro-solid-svg-icons";
+import {faDiagramProject, faSwatchbook, faShelves, faCog, faTowerCell, faClockRotateLeft} from "@fortawesome/pro-solid-svg-icons";
 </script>
 
 # Éditeur
@@ -39,6 +39,7 @@ alt="Boutons du Workspace au-dessus de l'explorateur, avec le workspace Tokens o
 | <LIcon :icon="faShelves" /> **Libraries** | Les [bibliothèques de nœuds](../visual-scripting/libraries) intégrées, les [plugins](../integrations/plugins) et les [packages npm](../integrations/npm). |
 | <LIcon :icon="faCog" /> **Settings** | **General** (nom de l'application, mode d'historique), **SEO** (voir [SEO](../deployment/seo)), **Progressive Web App** (voir [Application web](../deployment/web)), **Backend** (cookie salt), les **Cookies** définis dans l'éditeur et les **Stores** (les réinitialiser, ou effacer leurs [valeurs persistées](../logic/store#reinitialiser-les-stores)). |
 | <LIcon :icon="faTowerCell" /> **Injection** | Le code injecté dans l'application : **Head**, **Body**, **Script** et **Style** (voir [Style avancé](../styling/advanced-style)). |
+| <LIcon :icon="faClockRotateLeft" /> **Versions** | Application de bureau uniquement : enregistrer et restaurer des versions, branches, espaces de travail et dépôt distant (voir [Versions](./versions)). |
 
 Chaque workspace est divisé en sections : la barre d'outils en haut permet d'aller à une section.
 
@@ -82,7 +83,10 @@ alt="Inspecteur affichant les propriétés d'un élément de mise en page"
 
 La console est située en bas de l'éditeur. Elle vous permet d'afficher des valeurs pour déboguer votre application. Pour afficher une valeur, utilisez le nœud `Log` dans l'éditeur de logique. La valeur est aussi envoyée à la console de votre navigateur.
 
-Le panneau du bas a un second onglet, **Templates**, qui liste les composants prêts à l'emploi fournis par vos plugins. Glissez-en un dans l'**Explorer** pour l'ajouter à votre projet comme nouveau fichier.
+Le panneau du bas a d'autres onglets :
+
+- **Components** liste les composants que vous pouvez ajouter à une page : les vôtres, dans les dossiers de votre projet, et ceux de vos plugins, un dossier par plugin. Chaque carte affiche un aperçu en direct. Glissez une carte sur le canevas ou dans l'arbre de mise en page pour l'insérer. Voir [Builder](../interface/builder).
+- **Templates**, quand vos plugins en fournissent, liste des composants prêts à l'emploi. Glissez-en un dans l'**Explorer** pour l'ajouter à votre projet comme nouveau fichier.
 
 Pointez votre curseur sur la bordure du panneau et faites-la glisser pour le redimensionner, ou utilisez le bouton de bascule pour le masquer.
 
@@ -101,7 +105,7 @@ La vue principale est la partie centrale de l'éditeur. Elle affiche le fichier 
 | **Preview** | Utilisez le composant comme dans l'application finale. |
 | **Logic** | Modifiez le graphe de script visuel du composant. |
 
-D'autres options permettent d'ouvrir l'aperçu dans une nouvelle fenêtre (**Open preview in new window**), de bloquer les interactions (**Block interactions**), de verrouiller le mode aperçu (**Lock preview mode**) et d'afficher ou masquer le [mode insertion](../interface/builder#avec-le-mode-insertion).
+La barre d'outils en bas à gauche de la vue principale passe d'un mode à l'autre (`Alt + 1`, `Alt + 2`, `Alt + 3`), et a des boutons pour le [mode insertion](../interface/builder#avec-le-mode-insertion), **Interact with the preview**, **Preview text**, **Lock mode across pages**, **Preview code** et **Open preview in new window**. Pour les composants, elle règle aussi le cadre (**Frame**) et le fond (**Background**) du canevas, et **Show versions** affiche plusieurs versions du composant côte à côte. Voir [Aperçu](../interface/preview).
 
 <DImage
 :src="Screen6" :width="1280" :height="720"

@@ -1,5 +1,5 @@
 ---
-description: "Prévisualisez pages et composants dans l'éditeur : modes Builder et Preview, cadre de navigateur, tailles d'appareils, breakpoints, plein écran, captures d'écran et fenêtre d'aperçu détachée."
+description: "Prévisualisez pages et composants dans l'éditeur : modes Builder et Preview, cadre de navigateur, tailles d'appareils, breakpoints, cadre et fond des composants, versions de composant, plein écran, captures d'écran et fenêtre d'aperçu détachée."
 ---
 
 <script setup lang="ts">
@@ -7,7 +7,7 @@ import ResizeVideo from '/assets/images/layout/preview/resize.webm';
 import DeviceSwitchVideo from '/assets/images/layout/preview/device-switch.webm';
 import Frame from '/assets/images/layout/preview/frame.png';
 import DeviceMenu from '/assets/images/layout/preview/device-menu.png';
-import {faBan, faCode, faEye, faLock, faText, faWrench, faBolt} from "@fortawesome/pro-solid-svg-icons";
+import {faArrowPointer, faArrowUpRightFromSquare, faCode, faEye, faGrid2, faLock, faPlusCircle, faText, faWrench, faBolt} from "@fortawesome/pro-solid-svg-icons";
 </script>
 
 # Aperçu
@@ -16,9 +16,9 @@ La vue principale affiche en direct la page ou le composant en cours d'édition.
 
 | Mode | Usage |
 |---|---|
-| <LIcon :icon="faWrench" /> **Builder** | Sélectionner, déplacer et modifier les éléments. Voir [Builder](./builder). |
-| <LIcon :icon="faEye" /> **Preview** | Utiliser la page comme un visiteur : les événements s'exécutent, les conditions et boucles utilisent les vraies valeurs, les champs mettent à jour leurs variables. |
-| <LIcon :icon="faBolt" /> **Logic** | Modifier le graphe du fichier. Voir [Le Graphe](../visual-scripting/graph). |
+| <LIcon :icon="faWrench" /> **Builder** (`Alt + 1`) | Sélectionner, déplacer et modifier les éléments. Voir [Builder](./builder). |
+| <LIcon :icon="faEye" /> **Preview** (`Alt + 2`) | Utiliser la page comme un visiteur : les événements s'exécutent, les conditions et boucles utilisent les vraies valeurs, les champs mettent à jour leurs variables. |
+| <LIcon :icon="faBolt" /> **Logic** (`Alt + 3`) | Modifier le graphe du fichier. Voir [Le Graphe](../visual-scripting/graph). |
 
 ## Mode Builder
 
@@ -35,17 +35,19 @@ La barre d'outils a des boutons en plus en mode Builder :
 
 | Bouton | Effet |
 |---|---|
-| **Show insert mode** | Affiche les points d'insertion sur le canevas. Voir [Builder](./builder#avec-le-mode-insertion). |
-| <LIcon :icon="faBan" /> **Block interactions** | Activé par défaut : les clics sélectionnent les éléments, les événements ne s'exécutent pas, les liens ne naviguent pas et les champs ne modifient pas les variables. Désactivez-le pour essayer la page sans quitter le mode Builder. Les clics sélectionnent toujours les éléments. |
+| <LIcon :icon="faPlusCircle" /> **Insert mode** | Affiche les points d'insertion sur le canevas. Voir [Builder](./builder#avec-le-mode-insertion). |
+| <LIcon :icon="faArrowPointer" /> **Interact with the preview** | Désactivé par défaut : les clics sélectionnent les éléments, les événements ne s'exécutent pas, les liens ne naviguent pas et les champs ne modifient pas les variables. Activez-le pour essayer la page sans quitter le mode Builder. Les clics sélectionnent toujours les éléments. |
 | <LIcon :icon="faText" /> **Preview text** | Affiche les éléments **Text** avec leur contenu et leurs valeurs finales, au lieu du texte modifiable et des noms de variables. |
 
 ## Boutons communs
 
 | Bouton | Effet |
 |---|---|
-| <LIcon :icon="faLock" /> **Lock preview mode** | Garde le mode actuel quand vous ouvrez une autre page, depuis l'Explorer ou en suivant un lien. Sans lui, chaque page s'ouvre dans son dernier mode. |
+| <LIcon :icon="faLock" /> **Lock mode across pages** | Garde le mode actuel quand vous ouvrez une autre page, depuis l'Explorer ou en suivant un lien. Sans lui, chaque page s'ouvre dans son dernier mode. |
 | <LIcon :icon="faCode" /> **Preview code** | Affiche le code généré pour le fichier à côté de l'aperçu, en lecture seule. Disponible pour les composants, pages, scripts, stores, configurations, routes, crons, bases de données et médias. |
-| **Detach** | Ouvre l'aperçu dans une nouvelle fenêtre, dans l'éditeur web. Voir [Aperçu détaché](#apercu-detache). |
+| <LIcon :icon="faArrowUpRightFromSquare" /> **Open preview in new window** | Ouvre la page ou le composant dans sa propre fenêtre. Voir [Aperçu détaché](#apercu-detache). |
+
+Les fichiers sans canevas (scripts, stores, configurations, routes, crons, bases de données et médias) n'affichent que **Preview code**.
 
 ## Le cadre de navigateur
 
@@ -108,18 +110,29 @@ L'appareil s'applique à toutes les pages, jusqu'à la réouverture du projet. U
 
 ## Aperçu des composants
 
-Les composants (pas les pages) s'affichent sur un canevas, sans cadre de navigateur. Deux réglages de la section **Component** de l'inspector contrôlent l'affichage :
+Les composants (pas les pages) s'affichent sur un canevas, sans cadre de navigateur. En modes Builder et Preview, la barre d'outils a des boutons en plus :
 
-| Réglage | Effet |
+| Bouton | Effet |
 |---|---|
-| **Preview** | **Compact** : le composant à sa taille naturelle, centré. **Stretch** : aussi large que le canevas. **Full** : tout le canevas. |
-| **Container** | La largeur du conteneur autour du composant, pour le voir à une taille d'écran donnée : un appareil, un breakpoint ou une valeur personnalisée. Les styles responsive y réagissent. **Reset to default** l'efface. |
-| **Panel** | Le mode d'ouverture du fichier : Builder, Preview ou Logic. |
+| **Frame** | La disposition du composant : **Compact** (sa taille naturelle, centré), **Stretch** (aussi large que le canevas) ou **Full** (tout le canevas). En dessous, la largeur du conteneur autour du composant, pour le voir à une taille d'écran donnée : **Auto**, **Phone**, un breakpoint, **Desktop** ou une largeur personnalisée (**Custom width**) en pixels. Les styles responsive y réagissent. Le bouton affiche la largeur actuelle. |
+| **Background** | La couleur derrière le composant : **App background** ou l'un de vos [tokens](../styling/tokens) de couleur. **Checkerboard** dessine un damier derrière lui en mode Builder. |
+| <LIcon :icon="faGrid2" /> **Show versions** | Affiche plusieurs versions du composant côte à côte. Voir [Versions de composant](#versions-de-composant). |
 
-Ces réglages sont enregistrés avec le composant.
+Le cadre et le fond sont enregistrés avec le composant.
+
+### Versions de composant
+
+Un composant change souvent d'apparence selon ses [propriétés](./components#model) : un bouton principal et un bouton secondaire, une carte avec ou sans image. **Show versions** affiche le composant une fois par version sur un canevas, pour les voir toutes pendant que vous modifiez.
+
+- La première carte, **Default**, utilise les valeurs par défaut des propriétés.
+- **Add version** ajoute une carte. Sélectionnez une carte pour régler son nom (**Name**) et ses propriétés (**Properties**) dans l'inspector.
+- Chaque carte a des boutons pour la dupliquer (**Duplicate version**) et la supprimer (**Delete version**).
+- Déplacez et zoomez le canevas comme le canevas de logique.
+
+Les versions sont enregistrées avec le composant. Elles n'existent que dans l'éditeur : le composant lui-même ne change pas.
 
 ## Aperçu détaché
 
-Dans l'éditeur web, **Detach** ouvre la page ou le composant dans une nouvelle fenêtre, toujours en mode Preview. Placez-la sur un second écran pour voir le résultat pendant que vous modifiez : elle se met à jour en direct à chaque changement, sans enregistrer.
+**Open preview in new window** ouvre la page ou le composant dans sa propre fenêtre, toujours en mode Preview. Placez-la sur un second écran pour voir le résultat pendant que vous modifiez : elle se met à jour en direct à chaque changement, sans enregistrer.
 
-Si rien ne s'ouvre, autorisez les popups pour Luna Park dans votre navigateur, puis réessayez. La fenêtre détachée ne se met plus à jour quand l'éditeur est fermé.
+Dans l'éditeur web, la fenêtre est une popup du navigateur : si rien ne s'ouvre, autorisez les popups pour Luna Park, puis réessayez. Dans l'application de bureau, c'est une fenêtre séparée de l'application. La fenêtre détachée ne se met plus à jour quand l'éditeur est fermé.

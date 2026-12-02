@@ -70,7 +70,7 @@ alt="Clicking + in the label of a button on the canvas, then picking a Nuxt UI b
 
 ### With insert mode
 
-Toggle **Show insert mode** in the toolbar under the main view. Insertion points appear around and inside the elements of the canvas. Click one to open the element list and insert the element right there.
+Toggle **Insert mode** in the toolbar at the bottom left of the main view. Insertion points appear around and inside the elements of the canvas. Click one to open the element list and insert the element right there.
 
 ## The element list
 

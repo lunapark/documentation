@@ -4,10 +4,10 @@ description: "Install and use the Luna Park desktop editor to work on local proj
 
 # Desktop App
 
-Luna Park Desktop is the same editor as the cloud version, packaged as a native application. Projects live in a folder on your computer, so you can version them with Git, open them in your IDE, and let local AI agents work on them.
+Luna Park Desktop is the same editor as the cloud version, packaged as a native application. Projects live in a folder on your computer, so you can keep [versions](../workspace/versions) of them, open them in your IDE, and let local AI agents work on them.
 
 ::: warning Beta
-The desktop app is in beta. Keep a backup or a Git history of important projects.
+The desktop app is in beta. Enable [version history](../workspace/versions) or keep a backup of important projects.
 :::
 
 ## What the desktop app adds
@@ -17,6 +17,7 @@ The desktop app is in beta. Keep a backup or a Git history of important projects
 | Local projects | Projects are plain folders on disk (see [Project files](../workspace/project-files#on-disk-format)). |
 | Local servers | Generate the project and run it locally, with hot reload (see [Compilation](../deployment/compilation#compile-in-the-desktop-app)). |
 | Native apps | Build desktop, Android, and iOS apps (see [Desktop Apps](../deployment/desktop) and [Mobile Apps](../deployment/mobile)). |
+| Version history | Save versions, review changes on the canvas, use branches and workspaces, and push to GitHub or GitLab (see [Versions](../workspace/versions)). |
 | Local AI | Use local models or local coding agents in the [Sidekick](../workspace/sidekick#connect-an-ai). |
 | MCP server | Let an external agent such as Claude Code work on the project (see [AI Agents](../integrations/ai-agents)). |
 

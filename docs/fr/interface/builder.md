@@ -70,7 +70,7 @@ alt="Clic sur + dans l'étiquette d'un bouton du canevas, puis choix d'un bouton
 
 ### Avec le mode insertion
 
-Activez **Show insert mode** dans la barre d'outils sous la vue principale. Des points d'insertion apparaissent autour et à l'intérieur des éléments du canevas. Cliquez sur l'un d'eux pour ouvrir la liste des éléments et insérer l'élément à cet endroit.
+Activez **Insert mode** dans la barre d'outils en bas à gauche de la vue principale. Des points d'insertion apparaissent autour et à l'intérieur des éléments du canevas. Cliquez sur l'un d'eux pour ouvrir la liste des éléments et insérer l'élément à cet endroit.
 
 ## La liste des éléments
 

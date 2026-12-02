@@ -79,7 +79,8 @@ export default defineConfig({
                         items: [
                             { link: "/fr/workspace/editor", text: "Éditeur" },
                             { link: "/fr/workspace/project-files", text: "Fichiers du projet" },
-                            { link: "/fr/workspace/sidekick", text: "Sidekick" }
+                            { link: "/fr/workspace/sidekick", text: "Sidekick" },
+                            { link: "/fr/workspace/versions", text: "Versions" }
                         ],
                         text: "Éditeur & Espace de travail"
                     },
@@ -223,7 +224,8 @@ export default defineConfig({
                         items: [
                             { link: "/workspace/editor", text: "Editor" },
                             { link: "/workspace/project-files", text: "Project Files" },
-                            { link: "/workspace/sidekick", text: "Sidekick" }
+                            { link: "/workspace/sidekick", text: "Sidekick" },
+                            { link: "/workspace/versions", text: "Versions" }
                         ],
                         text: "Editor & Workspace"
                     },
