@@ -33,7 +33,7 @@ Click `Deploy` to publish the frontend of your application on a Luna Park link, 
 
 ### Source code
 
-`Download` the readable source code of your application: the npm project with a `.vue` file for each component and the TypeScript of your logic. It needs to be compiled before deployment. Not available on the Free plan.
+`Download` the readable source code of your application: the npm project with a `.vue` file for each component and the TypeScript of your logic. It needs to be compiled before deployment.
 
 ### Export code
 

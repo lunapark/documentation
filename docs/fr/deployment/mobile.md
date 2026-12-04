@@ -10,8 +10,8 @@ import {faWindow} from "@fortawesome/pro-solid-svg-icons";
 
 L'[application desktop](../getting-started/desktop-app) transforme votre projet en application native pour **Android** et **iOS**. Cliquez sur le bouton <LIcon :icon="faWindow"/> **Native app** de la barre supérieure.
 
-::: info Application desktop et licence
-Les builds mobiles s'exécutent sur votre machine : ils ne sont disponibles que dans l'application desktop, avec une licence **Edu** ou **Pro**.
+::: info Application desktop
+Les builds mobiles s'exécutent sur votre machine : ils ne sont disponibles que dans l'application desktop.
 :::
 
 ## Fonctionnement

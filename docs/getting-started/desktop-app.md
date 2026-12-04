@@ -31,14 +31,9 @@ Windows ARM and Linux ARM are not supported yet.
 
 ## License
 
-The app opens immediately while the license is checked. Activate it with your license key and a machine name. Editing and saving work offline; Pro features (generating and native builds) need an online check.
+The desktop app is free, with every feature: code generation, native builds, and commercial use. No license key is needed.
 
-| License | Desktop features |
-|---|---|
-| Free | Editing only (no commercial use). |
-| Edu / Pro | Everything, including code generation and native builds. |
-
-You can detach a license from a machine in the **Subscription** page of your account settings.
+Sign in with your Luna Park account in the **License** section of **File > Settings** to deploy your projects.
 
 ## Projects
 

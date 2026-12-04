@@ -39,14 +39,9 @@ Cliquez sur **Create a new project**, choisissez un emoji, un titre et un modèl
 | Nuxt project | Le plugin Nuxt UI installé et configuré. |
 | Testing project | Un projet minimal utilisant la réactivité, le backend, la base de données et les cookies. |
 
-### Offres
+### Tarifs
 
-| Offre | Pour | Principales limites |
-|---|---|---|
-| Free | Communauté | Pas d'usage commercial, badge « Made with » sur les exports, pas de téléchargement du code source, pas d'éditeur desktop. |
-| Pro | Particuliers | Tout. |
-| Org | Organisations | Tout. |
-| Edu | Éducation | Tout. |
+Luna Park est gratuit, avec toutes les fonctionnalités : usage commercial, aucun badge sur les exports, téléchargement du code source, éditeur desktop et builds natifs. Seul l'hébergement géré est payant (voir [Tarifs](https://luna-park.app/pricing)).
 
 ## La version desktop
 

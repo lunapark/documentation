@@ -31,14 +31,9 @@ Windows ARM et Linux ARM ne sont pas encore supportés.
 
 ## Licence
 
-L'application s'ouvre immédiatement pendant la vérification de la licence. Activez-la avec votre clé de licence et un nom de machine. L'édition et la sauvegarde fonctionnent hors ligne ; les fonctionnalités Pro (génération du code et builds natifs) nécessitent une vérification en ligne.
+L'application desktop est gratuite, avec toutes les fonctionnalités : génération du code, builds natifs et usage commercial. Aucune clé de licence n'est nécessaire.
 
-| Licence | Fonctionnalités desktop |
-|---|---|
-| Free | Édition uniquement (pas d'usage commercial). |
-| Edu / Pro | Tout, y compris la génération du code et les builds natifs. |
-
-Vous pouvez détacher une licence d'une machine depuis la page **Subscription** des réglages de votre compte.
+Connectez-vous avec votre compte Luna Park dans la section **License** de **File > Settings** pour déployer vos projets.
 
 ## Projets
 

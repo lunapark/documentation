@@ -33,7 +33,7 @@ Cliquez sur `Deploy` pour publier le frontend de votre application sur un lien L
 
 ### Code source
 
-`Download` le code source lisible de votre application : le projet npm avec un fichier `.vue` pour chaque composant et le TypeScript de votre logique. Il doit être compilé avant d'être déployé. Non disponible avec l'offre Free.
+`Download` le code source lisible de votre application : le projet npm avec un fichier `.vue` pour chaque composant et le TypeScript de votre logique. Il doit être compilé avant d'être déployé.
 
 ### Code d'export
 
